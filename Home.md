@@ -1,5 +1,3 @@
-Welcome to the EATO wiki!
-
 ## Project
 ## Logo
 ![Screenshot from 2022-02-08 10-26-29](https://user-images.githubusercontent.com/87610758/152902585-3c8e8694-ba3a-4096-a0c4-5a096f63c39c.png)
