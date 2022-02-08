@@ -1,4 +1,9 @@
 * [홈](https://github.com/codestates/EATO/wiki)
+## Project
+## Logo
+## About
+## Feature
+
 * 팀
   * [WorkLog](https://github.com/codestates/EATO/wiki/Work-Log)
   * [Team Rule](https://github.com/codestates/EATO/wiki/Team-Rules)
