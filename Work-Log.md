@@ -42,6 +42,7 @@
 <p>
 <p>
 - Stack : Express, JWT, Sequelize, MySql, Node.js
+<p>
 - Contributions
 <p>
 </div>
