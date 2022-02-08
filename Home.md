@@ -1,5 +1,5 @@
 ## Project
-![Screenshot from 2022-02-08 10-26-29](https://user-images.githubusercontent.com/87610758/152902585-3c8e8694-ba3a-4096-a0c4-5a096f63c39c.png)
+<img width="185" alt="스크린샷 2022-02-08 오전 11 01 59" src="https://user-images.githubusercontent.com/83867397/152903794-241b00bf-1d7c-4d8e-9bb5-ee568500097b.png">
 
 ## About
 잇투는 부담되는 배달비를 다른 유저들과 나눌 수 있도록 도와주는 웹 서비스입니다.\
