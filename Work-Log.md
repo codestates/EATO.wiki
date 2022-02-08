@@ -2,7 +2,7 @@
 
 | Role | Name | Position | Github ID | E-mail |
 | :----------- | :------------: | :------------: | :------------: | :------------: |
-| 팀장 | 정선우 | Back-End | sunwoong3 | sunw339@gmail.com |
+| 팀장 | 정선우 | Front-End | sunwoong3 | sunw339@gmail.com |
 | 팀원 | 김제완 | Back-End | Jaekomplett | wanzekim@gmail.com |
 | 팀원 | 이상석 | Front-End | leesangsuk-cloud | skysangsuk@gmail.com |
 | 팀원 | 이승섭 | Front-End | seo-B | abejaseop@gmail.com |
