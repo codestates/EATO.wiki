@@ -100,9 +100,9 @@
 <div markdown="1">
 <p>    
 
-![글작성모달](https://user-images.githubusercontent.com/83867397/153200155-6714f1b9-48f8-48d9-9991-8332100bb071.png)
+![글작성모달](https://user-images.githubusercontent.com/87610758/153206119-45b2b766-440b-43a3-ac8d-c9d491c04c19.png)
 
-![글작성모달 - 날짜](https://user-images.githubusercontent.com/83867397/153200130-fd40b9de-50ca-4487-b58d-5eb769f940a5.png)
+![글작성모달 - 날짜](https://user-images.githubusercontent.com/87610758/153206082-61f306e9-8470-445e-a751-436bcf71ba50.png)
 
 ![글작성모달 - 음식](https://user-images.githubusercontent.com/83867397/153200142-11b950f1-efee-4e29-9689-4b9e6906374f.png)
 
