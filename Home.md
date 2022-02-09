@@ -1,5 +1,5 @@
 ## Project
-
+![My project (1) 2 (1)](https://user-images.githubusercontent.com/87610758/153203352-ca91b859-5dfc-41dd-a6f9-ef3476458fc6.png)
 
 ## About
 잇투는 부담되는 배달비를 다른 유저들과 나눌 수 있도록 도와주는 웹 서비스입니다.\
