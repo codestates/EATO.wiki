@@ -88,7 +88,7 @@
 
 <P>
 <details>
-<summary>푸터</summary>
+<summary>네비게이션바</summary>
 <div markdown="1">
        
 [스크린샷링크]
@@ -99,7 +99,7 @@
 
 <P>
 <details>
-<summary>네비게이션바</summary>
+<summary>푸터</summary>
 <div markdown="1">
        
 [스크린샷링크]
