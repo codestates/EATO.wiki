@@ -43,7 +43,7 @@
 <div markdown="1">
 <p>
     
-![로그인페이지](https://user-images.githubusercontent.com/83867397/153199775-233dd054-da38-4bb4-9647-4c32fcad6f92.png)
+![로그인페이지](https://user-images.githubusercontent.com/85715932/153204171-f3bfda20-315b-483a-ab7e-52499b1a3739.png)
 
 <p>
 </div>
@@ -56,7 +56,7 @@
 <div markdown="1">
 <p>
     
-![회원가입페이지](https://user-images.githubusercontent.com/83867397/153199829-b8023c36-defa-4827-9159-5820b3de8503.png)
+![회원가입페이지](https://user-images.githubusercontent.com/85715932/153204183-8a1a3af3-4905-46ed-851b-6df7555fb070.png)
 
 <p>
 </div>
