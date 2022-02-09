@@ -85,3 +85,25 @@
 </div>
 </details>
 <p>
+
+<P>
+<details>
+<summary>푸터</summary>
+<div markdown="1">
+       
+[스크린샷링크]
+
+</div>
+</details>
+<p>
+
+<P>
+<details>
+<summary>네비게이션바</summary>
+<div markdown="1">
+       
+[스크린샷링크]
+
+</div>
+</details>
+<p>
