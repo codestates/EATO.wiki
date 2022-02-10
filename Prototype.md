@@ -111,9 +111,9 @@
 - 모바일
 
 ![모바일 채팅목록](https://user-images.githubusercontent.com/85715932/153347089-b7be45af-bf7f-427a-a8aa-96e0109cc3f2.png)
-![모바일 채팅창](https://user-images.githubusercontent.com/85715932/153347083-b5e26d1c-963a-4e9f-959f-9d615bb4d862.png)
-![모바일 채팅창 참여자목록 모달(유저)](https://user-images.githubusercontent.com/85715932/153347094-ea395ffa-9d38-4100-99c9-2531963313f2.png)
-![모바일 채팅창 참여자목록 모달(방장)](https://user-images.githubusercontent.com/85715932/153347097-2ac248ff-f2d5-4d42-8cbe-3b986eb714e9.png)
+![모바일 채팅창 (2)](https://user-images.githubusercontent.com/85715932/153360853-8af24a28-620f-4d4d-b95e-66e3d40c2313.png)
+![모바일 채팅창 참여자목록(방장)모달](https://user-images.githubusercontent.com/85715932/153360857-71b722c9-c22d-43f5-810f-0271ae2b0b3c.png)
+![모바일 채팅창 참여자목록(유저)모달](https://user-images.githubusercontent.com/85715932/153360867-8d2145fb-4552-441a-8907-d9cc4a2f586d.png)
 
 <p>
 </div>
