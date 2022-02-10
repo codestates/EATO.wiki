@@ -6,7 +6,7 @@
 
 - 웹
 
-![메인페이지](https://user-images.githubusercontent.com/83867397/153199508-78c680e7-8ae5-495f-a99c-d7844984cbbb.png)
+![메인페이지](https://user-images.githubusercontent.com/85715932/153363376-626861bf-40ae-42ce-a4ba-9101f5a7ce84.png)
 
 - 모바일
 
