@@ -5,6 +5,7 @@
 <p>
 
 ![메인페이지](https://user-images.githubusercontent.com/83867397/153199508-78c680e7-8ae5-495f-a99c-d7844984cbbb.png)
+- 모바일
 ![모바일 메인페이지](https://user-images.githubusercontent.com/85715932/153346752-c6df8d4e-2de8-48f0-b20a-2303dad763b2.png)
 
 <p>
