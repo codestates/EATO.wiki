@@ -136,6 +136,8 @@
 ![알림창 모달 알림O](https://user-images.githubusercontent.com/83867397/153200216-a53e17cd-3346-408c-9cd4-6d310817ec85.png)
 ![알림창 모달 알림X](https://user-images.githubusercontent.com/83867397/153200231-308749ad-6a66-458e-8aa1-81139849d6af.png)
 
+![모바일 네비게이션바](https://user-images.githubusercontent.com/85715932/153347499-f20dc568-8a01-4e44-840d-6b387fcf89eb.png)
+
 <p>
 </div>
 </details>
@@ -148,6 +150,8 @@
 <p>
     
 ![푸터](https://user-images.githubusercontent.com/83867397/153200287-112886af-781f-4a3d-97ac-dde2f1cefd10.png)
+
+![모바일 푸터](https://user-images.githubusercontent.com/85715932/153347575-8043318b-ca5a-4bff-b940-8c8c5d6a5c76.png)
 
 <p>
 </div>
