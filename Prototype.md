@@ -5,6 +5,7 @@
 <p>
 
 ![메인페이지](https://user-images.githubusercontent.com/83867397/153199508-78c680e7-8ae5-495f-a99c-d7844984cbbb.png)
+![모바일 메인페이지](https://user-images.githubusercontent.com/85715932/153346752-c6df8d4e-2de8-48f0-b20a-2303dad763b2.png)
 
 <p>
 </div>
@@ -18,6 +19,8 @@
 <p>
    
 ![홈페이지(검색기능)](https://user-images.githubusercontent.com/83867397/153202741-cb815c24-2e1d-45d5-80b8-0d798b6d8b2d.png)
+![모바일 홈페이지](https://user-images.githubusercontent.com/85715932/153346934-36d4554b-c715-405e-80f2-584307124c8b.png)
+
 <p>
 
 </div>
@@ -31,6 +34,7 @@
 <p>
 
 ![마이페이지](https://user-images.githubusercontent.com/83867397/153199709-e989bda3-a2e1-48de-babe-23d00de226af.png)
+![모바일 마이페이지](https://user-images.githubusercontent.com/85715932/153346968-fa1193f5-f113-4937-bb7f-1fc37be13dee.png)
 
 <p>
 </div>
@@ -75,6 +79,10 @@
 ![참여자목록](https://user-images.githubusercontent.com/83867397/153203952-e635ad4d-7c6d-4d13-a024-49710ecc9a98.png)
 ![참여자목록(방장)](https://user-images.githubusercontent.com/83867397/153203959-33786de2-3535-4898-b935-59fe461d8c4e.png)
 
+![모바일 채팅목록](https://user-images.githubusercontent.com/85715932/153347089-b7be45af-bf7f-427a-a8aa-96e0109cc3f2.png)
+![모바일 채팅창](https://user-images.githubusercontent.com/85715932/153347083-b5e26d1c-963a-4e9f-959f-9d615bb4d862.png)
+![모바일 채팅창 참여자목록 모달(유저)](https://user-images.githubusercontent.com/85715932/153347094-ea395ffa-9d38-4100-99c9-2531963313f2.png)
+![모바일 채팅창 참여자목록 모달(방장)](https://user-images.githubusercontent.com/85715932/153347097-2ac248ff-f2d5-4d42-8cbe-3b986eb714e9.png)
 
 <p>
 </div>
@@ -88,6 +96,11 @@
 <p>
     
 ![지도페이지](https://user-images.githubusercontent.com/83867397/153200039-9314294d-fb0b-4c24-8bd7-d2409629089e.png)
+
+![모바일 지도페이지(검색)](https://user-images.githubusercontent.com/85715932/153347214-ae10ea11-ab7f-4d63-b5f2-4b9c37cda317.png)
+![모바일 지도페이지(검색) (1)](https://user-images.githubusercontent.com/85715932/153347220-d51b37ce-e0ca-4d5b-9430-6a2cb031ffc3.png)
+![모바일 지도페이지](https://user-images.githubusercontent.com/85715932/153347226-461eacd8-f884-471b-9021-afc94d4534a9.png)
+![모바일 지도페이지(검색) (2)](https://user-images.githubusercontent.com/85715932/153347235-a363b981-92da-4523-8a79-5b7913a7d466.png)
 
 <p>
 </div>
@@ -105,6 +118,8 @@
 ![글작성모달 - 날짜](https://user-images.githubusercontent.com/87610758/153206082-61f306e9-8470-445e-a751-436bcf71ba50.png)
 
 ![글작성모달 - 음식](https://user-images.githubusercontent.com/83867397/153200142-11b950f1-efee-4e29-9689-4b9e6906374f.png)
+
+![모바일 글작성](https://user-images.githubusercontent.com/85715932/153347320-3f4c3c5d-a587-4142-bc47-2a493508472f.png)
 
 <p>
 </div>
