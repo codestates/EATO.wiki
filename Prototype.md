@@ -102,7 +102,7 @@
 
 - 웹
    
-![채팅창](https://user-images.githubusercontent.com/83867397/153199883-40b9dd11-8bb0-4ef4-b293-e9a037fd7f32.png)
+![채팅창](https://user-images.githubusercontent.com/85715932/153360156-58027d11-6692-4d0f-92a2-fed725afe267.png)
 
 
 ![참여자목록](https://user-images.githubusercontent.com/83867397/153203952-e635ad4d-7c6d-4d13-a024-49710ecc9a98.png)
@@ -150,7 +150,9 @@
 
 - 웹    
 
-![글작성모달](https://user-images.githubusercontent.com/87610758/153206119-45b2b766-440b-43a3-ac8d-c9d491c04c19.png)
+![포스트(모달)-게시물보기](https://user-images.githubusercontent.com/85715932/153360169-abc1ea18-f82c-4d24-bee7-d9b7eb3f29ed.png)
+
+![글작성모달-수정](https://user-images.githubusercontent.com/85715932/153360162-5153ae43-84c0-43e3-9813-393ec68d0ba7.png)
 
 ![글작성모달 - 날짜](https://user-images.githubusercontent.com/87610758/153206082-61f306e9-8470-445e-a751-436bcf71ba50.png)
 
