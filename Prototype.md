@@ -144,7 +144,7 @@
 
 <P>
 <details>
-<summary>글작성페이지</summary>
+<summary>글작성모달</summary>
 <div markdown="1">
 <p>
 
