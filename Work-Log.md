@@ -63,8 +63,8 @@
 ![NodeJS](https://img.shields.io/badge/node.js-6DA55F?style=for-the-badge&logo=node.js&logoColor=white)
 ![JWT](https://img.shields.io/badge/JWT-black?style=for-the-badge&logo=JSON%20web%20tokens)
 ![Express.js](https://img.shields.io/badge/express.js-%23404d59.svg?style=for-the-badge&logo=express&logoColor=%2361DAFB)
-![MongoDb](https://img.shields.io/badge/MongoDb-%218943?style=for-the-badge&logo=mongoDb&logoColor=218943)
-![Mongoose](https://img.shields.io/badge/Mongoose-%990000?style=for-the-badge&logo=mongoDb&logoColor=218943)
+![MongoDb](https://img.shields.io/badge/MongoDb-218943?style=for-the-badge&logo=mongodb&logoColor=white)
+![Mongoose](https://img.shields.io/badge/Mongoose-892B2B?style=for-the-badge&logo=mongoose&logoColor=white)
 
 
 <p>
