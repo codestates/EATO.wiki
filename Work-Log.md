@@ -78,7 +78,7 @@
 ![Mongoose](https://img.shields.io/badge/Mongoose-892B2B?style=for-the-badge&logo=mongoose&logoColor=white)
 <img alt="Socket.io" src ="https://img.shields.io/badge/Socket.io-010101.svg?&style=for-the-badge&logo=Socket.io&logoColor=ffffff"/>
 ![Bcrypy](https://img.shields.io/badge/bcrypy-003A70?style=for-the-badge&logo=AdGuard&logoColor=%2361DAFB) 
-
+<img alt="TypeScript" src ="https://img.shields.io/badge/TypeScript-3178C6.svg?&style=for-the-badge&logo=TypeScript&logoColor=fff"/>
 <p>
 - Contributions
 <p>
