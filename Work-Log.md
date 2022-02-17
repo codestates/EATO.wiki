@@ -20,10 +20,13 @@
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
 <img alt="React Router" src ="https://img.shields.io/badge/React Router-CA4245.svg?&style=for-the-badge&logo=React Router&logoColor=fff"/>
-<img alt="React Hooks" src ="https://img.shields.io/badge/React Hooks-61DAFB.svg?&style=for-the-badge&logo=React&logoColor=000000"/>
+<img alt="React Recoil" src ="https://img.shields.io/badge/React Recoil-61DAFB.svg?&style=for-the-badge&logo=React&logoColor=000000"/>
 ![Axios](https://img.shields.io/badge/Axios-6236FF?style=for-the-badge&logo=axios&logoColor=white)
 <img src="https://img.shields.io/badge/sass-FA8072?style=for-the-badge&logo=sass&logoColor=white">
 <img alt="GSAP" src ="https://img.shields.io/badge/GSAP-68BC71.svg?&style=for-the-badge&logo=GSAP&logoColor=fff"/>
+
+<!-- <img alt="React Hooks" src ="https://img.shields.io/badge/React Hooks-61DAFB.svg?&style=for-the-badge&logo=React&logoColor=000000"/> 
+-->
 
 <p>
 - Contributions
@@ -45,10 +48,13 @@
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
 <img alt="React Router" src ="https://img.shields.io/badge/React Router-CA4245.svg?&style=for-the-badge&logo=React Router&logoColor=fff"/>
-<img alt="React Hooks" src ="https://img.shields.io/badge/React Hooks-61DAFB.svg?&style=for-the-badge&logo=React&logoColor=000000"/>
+<img alt="React Recoil" src ="https://img.shields.io/badge/React Recoil-61DAFB.svg?&style=for-the-badge&logo=React&logoColor=000000"/>
 ![Axios](https://img.shields.io/badge/Axios-6236FF?style=for-the-badge&logo=axios&logoColor=white)
 <img src="https://img.shields.io/badge/sass-FA8072?style=for-the-badge&logo=sass&logoColor=white">
 <img alt="GSAP" src ="https://img.shields.io/badge/GSAP-68BC71.svg?&style=for-the-badge&logo=GSAP&logoColor=fff"/>
+
+<!-- <img alt="React Hooks" src ="https://img.shields.io/badge/React Hooks-61DAFB.svg?&style=for-the-badge&logo=React&logoColor=000000"/> 
+-->
 <p>
 - Contributions
 <p>
@@ -93,10 +99,13 @@
 ![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) 
 ![React](https://img.shields.io/badge/react-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB) 
 <img alt="React Router" src ="https://img.shields.io/badge/React Router-CA4245.svg?&style=for-the-badge&logo=React Router&logoColor=fff"/>
-<img alt="React Hooks" src ="https://img.shields.io/badge/React Hooks-61DAFB.svg?&style=for-the-badge&logo=React&logoColor=000000"/>
+<img alt="React Recoil" src ="https://img.shields.io/badge/React Recoil-61DAFB.svg?&style=for-the-badge&logo=React&logoColor=000000"/>
 ![Axios](https://img.shields.io/badge/Axios-6236FF?style=for-the-badge&logo=axios&logoColor=white)
 <img src="https://img.shields.io/badge/sass-FA8072?style=for-the-badge&logo=sass&logoColor=white">
 <img alt="GSAP" src ="https://img.shields.io/badge/GSAP-68BC71.svg?&style=for-the-badge&logo=GSAP&logoColor=fff"/>
+
+<!-- <img alt="React Hooks" src ="https://img.shields.io/badge/React Hooks-61DAFB.svg?&style=for-the-badge&logo=React&logoColor=000000"/> 
+-->
 <p>
 - Contributions
 <p>
