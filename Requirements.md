@@ -1,4 +1,4 @@
-## 🚘 Bare minimum requirements
+## 🚘 Bare minimum
 
 - 자신의 위치로 지역을 설정 할 수 있는 기능
 - 파티원과의 실시간 채팅 기능
